@@ -1,5 +1,5 @@
-* Built from decompile entirely, includes fixed terrain blends and re-added models.
-* Fixes for terrain blends near the various bunker entrances that "punch through" the terrain
-* Fixed obvious incorrect texture near the MG42 at the middle part of the map, near Axis team door.
-* Light entities are not restored.
-* Corrected texture alignment from all doors and the spinning radar antenna (broken due to decompile).
+The map is built off of a decompile. All models are added back, however light entities are not restored. The terrain blending (originally done via PCX alphamap) is redone using `q3map_alphaMod` brushes.
+
+An obvious texturing error near the MG42, overlooking the middle part of the map, has been fixed on this version.
+
+<img alt="mg_terrain" src="https://github.com/user-attachments/assets/7198e8ef-115f-4124-8144-ffb7e59be826" />
