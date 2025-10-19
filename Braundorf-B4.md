@@ -1,5 +1,5 @@
-* Built from decompile entirely, includes re-added models.
-* Editor images added for shaders that lack one.
-* No special shader, all required shaders are already in the original `braundorf.shader`.
-* Light entities are not restored.
-* Corrected texture alignment from doors at main gate and bunker side entrance (broken due to decompile).
+The map is built off of a decompile. All models are added back, however light entities are not restored.
+
+A texturing mistake present in the original is fixed on the cliffs, above the team door at the back door.
+
+<img alt="backdoor_cliffl" src="https://github.com/user-attachments/assets/b23521be-3141-4324-8663-c2c6b395d387" />
