@@ -1,4 +1,4 @@
-Home
+[[Home|Home]]
 
 Original maps:
 * [[Battery|Battery]]
