@@ -1,6 +1,6 @@
-[[Home|Home]]
+### [[Home|Home]]
 
-Original maps:
+### Original maps:
 * [[Battery|Battery]]
 * [[Fuel Dump|Fuel Dump]]
 * [[Gold Rush|Gold Rush]]
@@ -8,7 +8,7 @@ Original maps:
 * [[Radar|Radar]]
 * [[Rail Gun|Rail Gun]]
 
-Custom maps:
+### Custom maps:
 * [[Braundorf B4|Braundorf B4]]
 * [[Caen 2|Caen 2]]
 * [[Frostbite|Frostbite]]
