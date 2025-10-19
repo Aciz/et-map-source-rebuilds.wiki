@@ -1,10 +1,19 @@
-* Built from decompile entirely, includes re-added models.
-* Editor images added for shaders that lack one.
-* Tons of terrain shaders were modified to remove `q3map_tcMod scale` key from them. This is because the decompilation process already works with the scaled version of the shaders (`q3map_tcMod` is a compile-time directive), so the terrain already had the original scaling baked-in.
-* Added `_remap` key for windows of the truck models directly to the models for compile-time remapping (original map does this via mapscript).
-* Texture alignment on the rock models deviates slightly from the original, due to `q3map_tcMod scale` resulting in slightly different projection in BP format compared to AP.
-* Added lowercased versions of several textures in the map for Radiant compatibility on case-sensitive operating systems
-  * The game does not care about case sensitivity so these don't need to be included for any variations made from this source, this is purely for editor purposes.
-* Changed `textures/wb_alphamod/...` shaders to point to `textures/warbell_source_rebuild/...`, the original map does not ship with these shaders and textures anyway as they are compile time only, so for convenience I bundled them here with the shader file for the map.
-* Light entities are not restored.
-* Corrected texture alignment from all doors (broken due to decompile).
+The map is built off of a decompile. All models are added back, however light entities are not restored.
+
+Tons of custom terrain shaders were added without `q3map_tcMod scale` key like the originals had. This is because the decompilation process already works with the scaled version of the shaders (`q3map_tcMod` is a compile-time directive), so the terrain already had the original scaling baked-in.
+
+The repository contains lowercased versions of several textures in the map for Radiant compatibility on case-sensitive operating systems. The game does not care about case sensitivity so these don't need to be included for any variations made from this source, this is purely for editor purposes.
+
+Terrain alphamod brush paths are changed to point to the shaders included in this repository. The original map used `textures/wb_alphamod/...` path, but because this is a compile-time shader, it was never included with the original map, so it would have to be recreated anyway. Thus for convenience, I've changed the paths and included them here.
+
+The truck models have `_remap` key for windows for compile-time remapping (original map does this via mapscript).
+
+Texture alignment on the rock models deviates slightly from the original, due to `q3map_tcMod scale` resulting in slightly different projection in BP format compared to AP.
+
+<img alt="rocks" src="https://github.com/user-attachments/assets/4f06c034-85e5-4c40-892e-3384c825175e" />
+
+&nbsp;
+
+An obvious texturing error near the bridge on the first stage has been fixed.
+
+<img alt="riverbed_cliff" src="https://github.com/user-attachments/assets/d0fc96d2-f6c9-4d56-98d7-55fd31aeaa10" />
