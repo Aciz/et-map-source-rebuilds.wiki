@@ -1,0 +1,1 @@
+Terrain blending has been converted from PCX alphamap to use `q3map_alphaMod` instead.
