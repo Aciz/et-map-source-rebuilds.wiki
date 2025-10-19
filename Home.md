@@ -2,7 +2,9 @@ Here you will information about the changes made to each of the maps hosted here
 
 * [[Battery|Battery]]
 * [[Fuel Dump|Fuel Dump]]
+* [[Gold Rush|Gold Rush]]
 * [[Oasis|Oasis]]
+* [[Radar|Radar]]
 * [[Rail Gun|Rail Gun]]
 * [[Braundorf B4|Braundorf B4]]
 * [[Caen 2|Caen 2]]
