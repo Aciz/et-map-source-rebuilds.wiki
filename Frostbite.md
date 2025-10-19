@@ -1,4 +1,4 @@
-The map is built off of a decompile. All models are added back, however light entities are not restored. The terrain blending (originally done via PCX alphamap) is redone using q3map_alphaMod brushes.
+The map is built off of a decompile. All models are added back, however light entities are not restored. The terrain blending (originally done via PCX alphamap) is redone using `q3map_alphaMod` brushes.
 
 The original Frostbite has a vertex lit terrain. I have setup a lightmapped terrain for this version.
 
