@@ -1,3 +1,5 @@
+Terrain blending has been converted from PCX alphamap to use `q3map_alphaMod` instead.
+
 Oasis terrain contains few broken terrain blends. These are unfixable due to trying to achieve 3-way texture blending, without changing the shaders around. I have corrected one of them, on the hills above the old city wall.
 
 <img alt="oldcity_hill-3way" src="https://github.com/user-attachments/assets/670df55b-3d2a-44b4-be23-0d5cd592ee8b" />
