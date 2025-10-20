@@ -8,6 +8,7 @@ Here you will information about the changes made to each of the maps hosted here
 * [[Rail Gun|Rail Gun]]
 * [[Braundorf B4|Braundorf B4]]
 * [[Caen 2|Caen 2]]
+* [[ET UFO|ET UFO]]
 * [[Frostbite|Frostbite]]
 * [[Snatch 3|Snatch 3]]
 * [[TC Base|TC Base]]
