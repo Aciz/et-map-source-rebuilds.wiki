@@ -10,6 +10,8 @@ Invisible sides of the sea water brush have been textured with `common/nodrawwat
 
 The "bottom" of the map (big brush sealing the map) was originally textured, and unnecessarily lightmapped. I have caulked this as it's invisible in normal gameplay anyway.
 
+The three breakable barricades on the beach are consistently shootable and breakable with bullets on this version. This means they also block bullets. The original ET Beach had an inconsistent behavior on these, presumably due to older compilers inconsistently deducing brush contents when using mixed contentparms on brush sides. While they don't really make sense to be shootable by bullets, most of the brushes in them are shootable and block bullets in the original, so I opted to make them be consistent to that due to it being the majority behavior.
+
 The terrain in original ET Beach has some texture alignment issues, presumably originating from the porting job from RTCW to ET. I have fixed these, however a side effect of this is that the terrain texturing is aligned slightly differently in some places, which you will notice in the screenshots on this page. Below is an example of the misaligned textures, near the Sea Wall.
 
 <img alt="texture_align" src="https://github.com/user-attachments/assets/dab6d405-b788-485a-baad-a271c7580688" />
