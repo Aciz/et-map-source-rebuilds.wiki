@@ -1,4 +1,4 @@
-The map is built off of a decompile. All models are added back, however light entities are not restored. The terrain blending (originally done via PCX alphamap) is redone using `q3map_alphaMod` brushes.
+The map is built off of a decompile. All models are added back, however light entities are not restored. The terrain blending (originally done via PCX alphamap) is redone using `q3map_alphaMod` brushes. Note that this map uses some models from RTCW, which are not included in the repository. However, these are (unnecessarily) included in the original `et_beach.pk3`, therefore I have opted to not host them here.
 
 The original ET Beach has a vertex lit terrain. I have setup a lightmapped terrain for this version.
 
