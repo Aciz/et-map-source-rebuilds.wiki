@@ -10,6 +10,7 @@ Here you will information about the changes made to each of the maps hosted here
 * [[Caen 2|Caen 2]]
 * [[ET UFO|ET UFO]]
 * [[Frostbite|Frostbite]]
+* [[Karsiah TE2|Karsiah TE2]]
 * [[Snatch 3|Snatch 3]]
 * [[TC Base|TC Base]]
 * [[Venice|Venice]]
