@@ -10,6 +10,6 @@ Other spots with 3-way blends (not fixed)
   * Hills right of cave entrance on Allies 1st spawn.
   * Indoor area at the door next to old city wall.
 
-The dragon teeth models around the broken tank have had their model paths fixed to point to the path matching the ET mapping SDK release (models/mapobjects/miltary_trim/dragon_teeth.md3 -> models/mapobjects/military_trim/dragon_teeth.md3)
+The dragon teeth models around the broken tank have had their model paths fixed to point to the path matching the ET mapping SDK release (`models/mapobjects/miltary_trim/dragon_teeth.md3` -> `models/mapobjects/military_trim/dragon_teeth.md3`)
 
 <img alt="model_path" src="https://github.com/user-attachments/assets/a1eb286d-449f-4560-9477-2d6037423adb" />
