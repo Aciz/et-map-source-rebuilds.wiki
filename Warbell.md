@@ -14,6 +14,8 @@ Texture alignment on the rock models deviates slightly from the original, due to
 
 &nbsp;
 
-An obvious texturing error near the bridge on the first stage has been fixed.
+Obvious texturing errors near the bridge on the first stage and on the cliffs next to guardhouse have been fixed.
 
 <img alt="riverbed_cliff" src="https://github.com/user-attachments/assets/d0fc96d2-f6c9-4d56-98d7-55fd31aeaa10" />
+<img alt="guardhouse_cliff" src="https://github.com/user-attachments/assets/db316841-7e16-4e17-8806-4d890b73faff" />
+
